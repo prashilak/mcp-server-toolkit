@@ -20,7 +20,7 @@ export function createLogger(minLevel: LogLevel = "info") {
       message,
       ...(context === undefined ? {} : { context }),
     };
-    process.stderr.write(`${JSON.stringify(entry)}\\n`);
+    process.stderr.write(`${JSON.stringify(entry)}\n`);
   };
 
   return {
